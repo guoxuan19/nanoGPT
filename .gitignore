@@ -2,6 +2,10 @@
 .idea
 .ipynb_checkpoints/
 .vscode
+
+# 排除模型训练输出文件夹
+out-shakespeare-char/
+
 __pycache__/
 *.bin
 *.pkl
